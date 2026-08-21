@@ -11,4 +11,10 @@ At AXIONA Systems, we design execution thinking and systems where STOP is not a 
 The goal is not to avoid errors.
 The goal is to ensure that **no error can pass silently**.
 
+This repository is a public engineering concept note. It intentionally contains no operational implementation, private infrastructure, credentials, customer data or internal system architecture.
+
 **AXIONA Systems — controlled execution • provable states**
+
+https://axiona.systems/
+
+Copyright © 2026 AXIONA Systems. All rights reserved.
